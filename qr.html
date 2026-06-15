@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const token = params.get("token");
+
+    if(token){
+      window.location.href = "https://teachablemachine.withgoogle.com/";
+    } else {
+      document.body.innerHTML = "QR geçersiz";
+    }
+  </script>
+</head>
+<body>
+Yönlendiriliyor...
+</body>
+</html> 
